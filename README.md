@@ -1,4 +1,4 @@
-# snapwonders-com
+# SNAPWONDERS
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,50 +64,89 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-snapwonders-com provides forensic analysis and steganography tools for photos and videos. Their platform, snapWONDERS, offers free forensic analysis exposing GPS, device fingerprints, and metadata, as well as Vaultify for privacy‑first steganography that hides files inside media. The service includes conversion tools, a signals database, and developer APIs for integration, all without requiring an account.
+snapWONDERS provides free photo and video forensics tools that expose GPS data, device fingerprints, and metadata. It also offers Vaultify, a steganography service that hides any file inside a photo or video using military‑grade encryption. The platform operates over clearnet, Tor, and I2P, offering REST and MCP APIs for forensic analysis, steganography, and media conversion, with open‑source SDKs for Python, JavaScript, PHP, and Go.
 
-**Areas:** Company · Forensics · Steganography · MediaConversion · API
+**Areas:** Forensics · Steganography · Media Conversion · Privacy · Open Source
 
-## snapwonders-com on APIs.io
+## SNAPWONDERS on APIs.io
 
-Everything profiled for snapwonders-com is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/snapwonders-com/](https://apis.io/providers/snapwonders-com/)** — or go straight to one of the APIs or properties below.
+Everything profiled for SNAPWONDERS is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/snapwonders-com/](https://apis.io/providers/snapwonders-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (8)
 
-- [snapWONDERS API](https://apis.io/apis/snapwonders-com/snapwonders-api/) — snapWONDERS API provides forensic analysis, steganography, and media conversion endpoints.
-- [snapWONDERS API / MCP API](https://apis.io/apis/snapwonders-com/snapwonders-api-mcp-api/) — The snapWONDERS API is available over **Clearnet**, **Tor** and **I2P** (dark web). All endpoints and this Swagger UI work identically on all three networks.
+- [snapwonders-com Analyse API](https://apis.io/apis/snapwonders-com/snapwonders-com-analyse-api/) — **Analyse images and videos for forensic integrity.** Detects faces, text regions, watermarks, and manipulation artefacts. Returns a per-file forensic grade…
+- [snapwonders-com Convert API](https://apis.io/apis/snapwonders-com/snapwonders-com-convert-api/) — **Convert images, videos, and PDFs to different formats.** Supports format conversion, quality control, image resize, video resolution cap, metadata…
+- [snapwonders-com Hide API](https://apis.io/apis/snapwonders-com/snapwonders-com-hide-api/) — **Conceal content inside a cover image.** The output is a stego image visually identical to the original cover that carries an encrypted hidden payload. All…
+- [snapwonders-com MCP API](https://apis.io/apis/snapwonders-com/snapwonders-com-mcp-api/) — Model Context Protocol endpoint for AI agent integration. 19 tools across steganography (`vaultify_*`), forensic analysis (`snapwonders_analyse_*`), and…
+- [snapwonders-com Media Upload - Direct API](https://apis.io/apis/snapwonders-com/snapwonders-com-media-upload-direct-api/) — **Start here.** One request per file: `POST /api/upload` with the file as the request body and four plain headers (`X-Api-Key`, `X-Upload-Uid`,…
+- [snapwonders-com Media Upload - TUS Resumable API](https://apis.io/apis/snapwonders-com/snapwonders-com-media-upload-tus-resumable-api/) — The [TUS](https://tus.io) resumable protocol at `/api/tus` — several requests per file: `POST` to create the upload, `PATCH` to send chunks, `HEAD` to query…
+- [snapwonders-com Reveal API](https://apis.io/apis/snapwonders-com/snapwonders-com-reveal-api/) — **Extract hidden content from a stego image.** Requires the same password used when the content was originally hidden. All endpoints require `X-Api-Key`.…
+- [snapwonders-com Status API](https://apis.io/apis/snapwonders-com/snapwonders-com-status-api/) — Service health endpoint. No authentication required.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [snapwonders-com-mcp.yml](https://apis.io/servers/snapwonders-com/snapwonders-com-mcp-yml/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [SNAPWONDERS Agentic Access](https://apis.io/agentic-access/snapwonders-com/snapwonders-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Snapwonders Com Context](https://apis.io/jsonld/snapwonders-com/snapwonders-com-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [SNAPWONDERS Openapi Overlay](https://apis.io/overlays/snapwonders-com/snapwonders-com-openapi-overlay/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
 
-- [snapwonders-com API Rules](https://apis.io/rules/snapwonders-com/snapwonders-com-rules/)
+- [SNAPWONDERS API Rules](https://apis.io/rules/snapwonders-com/snapwonders-com-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Snapwonders Com Domain Security](https://apis.io/security/snapwonders-com/snapwonders-com-domain-security/)
-- [Snapwonders Com Vulnerability Disclosure](https://apis.io/security/snapwonders-com/snapwonders-com-vulnerability-disclosure/)
+- [SNAPWONDERS Authentication](https://apis.io/security/snapwonders-com/snapwonders-com-authentication/)
+- [SNAPWONDERS Domain Security](https://apis.io/security/snapwonders-com/snapwonders-com-domain-security/)
+- [SNAPWONDERS Vulnerability Disclosure](https://apis.io/security/snapwonders-com/snapwonders-com-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [SNAPWONDERS Scopes](https://apis.io/scopes/snapwonders-com/snapwonders-com-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Snapwonders Com Plans Pricing](https://apis.io/plans/snapwonders-com/snapwonders-com-plans-pricing/)
+- [SNAPWONDERS Plans Pricing](https://apis.io/plans/snapwonders-com/snapwonders-com-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://snapwonders.com/)
-- [Documentation](https://snapwonders.com/api)
+- [Documentation](https://snapwonders.com/developers)
+- [Getting started](https://snapwonders.com/developers#getting-started)
 - [API reference](https://snapwonders.com/api)
 - [Pricing](https://snapwonders.com/pricing)
+- [Sign up](https://snapwonders.com/signup)
 - [Security](https://snapwonders.com/vulnerability-disclosure-policy)
 - [Terms of service](https://snapwonders.com/terms-of-service)
 - [Privacy policy](https://snapwonders.com/privacy-policy)
@@ -115,33 +154,33 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 39.9** — developing · rubric 0.25.0 · scored 2026-10-30
+**Kin Score 52.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 67.9 |
-| Contract quality | 24.0 |
-| Contract governance | 79.1 |
-| Operational transparency | 15.8 |
-| Developer ergonomics | 26.2 |
-| Access clarity | 44.7 |
+| Discoverability | 86.7 |
+| Contract quality | 52.4 |
+| Contract governance | 22.0 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 63.6 |
+| Access clarity | 51.1 |
 
-**Agent readiness 19.7** — agent-aware
+**Agent readiness 33.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
-| Reversibility Documented | — |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
 | MCP Server | documented (partial credit) |
-| Auth Clarity | — |
+| Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
-| Well Known Catalog | yes |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -149,10 +188,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
-| Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/snapwonders-com/](https://apis.io/providers/snapwonders-com/).
 
@@ -160,7 +204,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for snapwonders-com: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SNAPWONDERS: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
