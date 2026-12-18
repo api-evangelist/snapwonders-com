@@ -137,6 +137,12 @@ Published plans, tiers and prices.
 
 - [SNAPWONDERS Plans Pricing](https://apis.io/plans/snapwonders-com/snapwonders-com-plans-pricing/)
 
+#### Rate limits (1)
+
+Published request limits.
+
+- [SNAPWONDERS Rate Limits](https://apis.io/rate-limits/snapwonders-com/snapwonders-com-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -154,7 +160,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 52.3** — developing · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 50.5** — developing · rubric 0.35.0 · scored 2026-12-12
 
 | Facet | Score |
 |---|---|
@@ -162,10 +168,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract quality | 52.4 |
 | Contract governance | 22.0 |
 | Operational transparency | 14.3 |
-| Developer ergonomics | 63.6 |
+| Developer ergonomics | 62.1 |
 | Access clarity | 51.1 |
 
-**Agent readiness 33.1** — agent-ready
+**Agent readiness 31.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -179,7 +185,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | verified |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | documented (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -195,8 +201,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
 
-**Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/snapwonders-com/](https://apis.io/providers/snapwonders-com/).
 
