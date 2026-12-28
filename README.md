@@ -1,4 +1,4 @@
-# SNAPWONDERS
+# snapWONDERS
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-snapWONDERS provides free photo and video forensics tools that expose GPS data, device fingerprints, and metadata. It also offers Vaultify, a steganography service that hides any file inside a photo or video using military‑grade encryption. The platform operates over clearnet, Tor, and I2P, offering REST and MCP APIs for forensic analysis, steganography, and media conversion, with open‑source SDKs for Python, JavaScript, PHP, and Go.
+snapWONDERS is an Australian online service for photo and video forensic analysis. It starts from one stand: anything in a file can be forged, so no single check can prove a photo or video is real or fake. Instead, snapWONDERS accounts for every byte in the file and weighs many independent signals together (metadata, compression and device fingerprints, Content Credentials, a trained pixel analysis and the structure of the file itself) to tell the file's story and show how sure the evidence is. Each report gives two grades, Authenticity and Exposure, with evidence maps. The same team runs snapWONDERS Vaultify, a steganography service that hides an encrypted file inside a photo or video, and a file conversion service. Everything is also available to developers through a public API, SDKs for Python, JavaScript, PHP and Go, and an MCP server for AI assistants. snapWONDERS is a business name of Golden Software Engineers Pty Ltd and is based in Melbourne, Australia.
 
 **Areas:** Forensics · Steganography · Media Conversion · Privacy · Open Source
 
-## SNAPWONDERS on APIs.io
+## snapWONDERS on APIs.io
 
-Everything profiled for SNAPWONDERS is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/snapwonders-com/](https://apis.io/providers/snapwonders-com/)** — or go straight to one of the APIs or properties below.
+Everything profiled for snapWONDERS is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/snapwonders-com/](https://apis.io/providers/snapwonders-com/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (8)
 
@@ -97,7 +97,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [SNAPWONDERS Agentic Access](https://apis.io/agentic-access/snapwonders-com/snapwonders-com-agentic-access/)
+- [snapWONDERS Agentic Access](https://apis.io/agentic-access/snapwonders-com/snapwonders-com-agentic-access/)
 
 #### JSON-LD (1)
 
@@ -105,43 +105,51 @@ Linked-data contexts for the provider's vocabulary.
 
 - [Snapwonders Com Context](https://apis.io/jsonld/snapwonders-com/snapwonders-com-context/)
 
-#### Overlays (1)
+#### Overlays (9)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [SNAPWONDERS Openapi Overlay](https://apis.io/overlays/snapwonders-com/snapwonders-com-openapi-overlay/)
+- [snapWONDERS Analyse Api Phrasing Overlay](https://apis.io/overlays/snapwonders-com/snapwonders-com-analyse-api-phrasing-overlay/)
+- [snapWONDERS Convert Api Phrasing Overlay](https://apis.io/overlays/snapwonders-com/snapwonders-com-convert-api-phrasing-overlay/)
+- [snapWONDERS Hide Api Phrasing Overlay](https://apis.io/overlays/snapwonders-com/snapwonders-com-hide-api-phrasing-overlay/)
+- [snapWONDERS Mcp Api Phrasing Overlay](https://apis.io/overlays/snapwonders-com/snapwonders-com-mcp-api-phrasing-overlay/)
+- [snapWONDERS Media Upload Direct Api Phrasing Overlay](https://apis.io/overlays/snapwonders-com/snapwonders-com-media-upload-direct-api-phrasing-overlay/)
+- [snapWONDERS Media Upload Tus Resumable Api Phrasing Overlay](https://apis.io/overlays/snapwonders-com/snapwonders-com-media-upload-tus-resumable-api-phrasing-overlay/)
+- [snapWONDERS Openapi Overlay](https://apis.io/overlays/snapwonders-com/snapwonders-com-openapi-overlay/)
+- [snapWONDERS Reveal Api Phrasing Overlay](https://apis.io/overlays/snapwonders-com/snapwonders-com-reveal-api-phrasing-overlay/)
+- [snapWONDERS Status Api Phrasing Overlay](https://apis.io/overlays/snapwonders-com/snapwonders-com-status-api-phrasing-overlay/)
 
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
 
-- [SNAPWONDERS API Rules](https://apis.io/rules/snapwonders-com/snapwonders-com-rules/)
+- [snapWONDERS API Rules](https://apis.io/rules/snapwonders-com/snapwonders-com-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [SNAPWONDERS Authentication](https://apis.io/security/snapwonders-com/snapwonders-com-authentication/)
-- [SNAPWONDERS Domain Security](https://apis.io/security/snapwonders-com/snapwonders-com-domain-security/)
-- [SNAPWONDERS Vulnerability Disclosure](https://apis.io/security/snapwonders-com/snapwonders-com-vulnerability-disclosure/)
+- [snapWONDERS Authentication](https://apis.io/security/snapwonders-com/snapwonders-com-authentication/)
+- [snapWONDERS Domain Security](https://apis.io/security/snapwonders-com/snapwonders-com-domain-security/)
+- [snapWONDERS Vulnerability Disclosure](https://apis.io/security/snapwonders-com/snapwonders-com-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [SNAPWONDERS Scopes](https://apis.io/scopes/snapwonders-com/snapwonders-com-scopes/)
+- [snapWONDERS Scopes](https://apis.io/scopes/snapwonders-com/snapwonders-com-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [SNAPWONDERS Plans Pricing](https://apis.io/plans/snapwonders-com/snapwonders-com-plans-pricing/)
+- [snapWONDERS Plans Pricing](https://apis.io/plans/snapwonders-com/snapwonders-com-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [SNAPWONDERS Rate Limits](https://apis.io/rate-limits/snapwonders-com/snapwonders-com-rate-limits/)
+- [snapWONDERS Rate Limits](https://apis.io/rate-limits/snapwonders-com/snapwonders-com-rate-limits/)
 
 ## Where to find this API
 
@@ -153,10 +161,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [API reference](https://snapwonders.com/api)
 - [Pricing](https://snapwonders.com/pricing)
 - [Sign up](https://snapwonders.com/signup)
+- [Changelog](https://snapwonders.com/developers/changelog)
 - [Security](https://snapwonders.com/vulnerability-disclosure-policy)
 - [Terms of service](https://snapwonders.com/terms-of-service)
 - [Privacy policy](https://snapwonders.com/privacy-policy)
 - [GitHub](https://github.com/snapWONDERS)
+- [Status](https://snapwonders.com/developers/status)
 
 ## API Evangelist rating
 
@@ -212,7 +222,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SNAPWONDERS: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for snapWONDERS: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
