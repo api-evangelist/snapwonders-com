@@ -87,11 +87,12 @@ Everything profiled for snapWONDERS is published on APIs.io rather than in this 
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### MCP servers (1)
+#### MCP servers (2)
 
 Model Context Protocol servers that expose the API to agents.
 
-- [snapwonders-com-mcp.yml](https://apis.io/servers/snapwonders-com/snapwonders-com-mcp-yml/)
+- [Moved to /providers/snapwonders-com/](https://apis.io/servers/snapwonders-com/snapwonders-com-mcp-yml/)
+- [snapWONDERS MCP server](https://apis.io/servers/snapwonders-com/snapwonders-mcp-server/)
 
 #### Agentic access (1)
 
@@ -170,35 +171,35 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 50.5** — developing · rubric 0.35.0 · scored 2026-12-12
+**Kin Score 57.6** — strong · rubric 0.43.0 · scored 2026-12-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 86.7 |
-| Contract quality | 52.4 |
+| Discoverability | 91.7 |
+| Contract quality | 56.1 |
 | Contract governance | 22.0 |
-| Operational transparency | 14.3 |
+| Operational transparency | 54.8 |
 | Developer ergonomics | 62.1 |
 | Access clarity | 51.1 |
 
-**Agent readiness 31.3** — agent-ready
+**Agent readiness 58.2** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | documented (partial credit) |
+| Reversibility Documented | verified |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
-| Error Semantics | documented (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
-| Rate Limit Signal | — |
+| Rate Limit Signal | verified |
 | Event Surface Described | — |
 | Agent Skills | documented (partial credit) |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
-| Agent Card | — |
+| Agent Card | conformant |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
@@ -207,14 +208,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
+| Onboarding Descriptor | yes |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 | Oss Agent Tooling | na |
 | Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | hosted |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | full |
 
-**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 33.1** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/snapwonders-com/](https://apis.io/providers/snapwonders-com/).
 
